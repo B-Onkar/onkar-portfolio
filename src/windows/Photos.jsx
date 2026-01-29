@@ -12,7 +12,7 @@ const Photos = () => {
       <div id="window-header">
         <WindowControls target="photos" />
 
-        <div className="w-full justify-end items-center gap-3 text-gray-500">
+        <div className="flex w-full justify-end items-center gap-3 text-gray-500">
           <Mail className="icon" />
           <Search className="icon" />
         </div>
